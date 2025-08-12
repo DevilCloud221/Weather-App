@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Weather Forecasting</title>
+    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="favicon.png">
+
+
+</head>
+<body>
+      <button id = "mode">Change Mode</button>
+    <div class="gif-background"></div>
+        <div class="container">
+         <header>
+            <h1 style = "color:tomato;">Weather Dashboard</h1>
+            <br>
+            <h4><marquee behavior="" direction="left">This Weather App is Created By Amaan</marquee></h4>
+        </header>
+        <main>
+            <div class="search-box">
+                <input type="text" id="locationInput" placeholder="Search for a city" />
+                <button id="searchBtn">Search</button>
+            </div>
+            
+          <div class="weather-info visible">
+    <h2 id="locationName" style= "color:red">City Name</h2>
+
+    <div class="weather-sections">
+        <!-- General Info Table -->
+        <table class="weather-table">
+            <caption>General Information</caption>
+            <tr><td><strong>Temperature:</strong></td><td id="temperature">--°C</td></tr>
+            <tr><td><strong>Condition:</strong></td><td id="condition">--</td></tr>
+            <tr><td><strong>Humidity:</strong></td><td id="humidity">--%</td></tr>
+            <tr><td><strong>Air Quality:</strong></td><td id="airQuality">--</td></tr>
+            <tr><td><strong>Wind Speed:</strong></td><td id="wind">-- m/s</td></tr>
+            <tr><td><strong>Sunrise:</strong></td><td id="sunrise">--</td></tr>
+            <tr><td><strong>Sunset:</strong></td><td id="sunset">--</td></tr>
+        </table>
+        
+
+        <!-- Atmospheric Info Table -->
+        <table class="weather-table">
+            <caption>Atmospheric Conditions</caption>
+            <tr><td><strong>Timezone:</strong></td><td id="timezone">--</td></tr>
+            <tr><td><strong>Visibility:</strong></td><td id="visibility">-- km</td></tr>
+            <tr><td><strong>Pressure:</strong></td><td id="pressure">-- hPa</td></tr>
+            <tr><td><strong>Cloudiness:</strong></td><td id="clouds">--%</td></tr>
+            <tr><td><strong>Description:</strong></td><td id="weatherDescription">--</td></tr>
+            <tr><td><strong>Last Updated:</strong></td><td id="lastUpdated">--</td></tr>
+        </table>
+    </div>
+
+    <!-- Weather Icon and Error -->
+    <p id="weatherIcon" style="font-size: 50px;"></p>
+    <p id="error" style="color: red;"></p>
+</div>
+
+        </main>
+        <footer style="margin-top: 40px;">
+            <p style="font-size: 14px; color: burlywood">Copyright © 2025 by Amaan. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

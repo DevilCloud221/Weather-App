@@ -1,0 +1,197 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html, body {
+    height: 100%;
+    font-family: 'Arial', sans-serif;
+    background: transparent; /* changed from linear-gradient */
+    color: #000;
+    overflow: hidden;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 20px;
+    overflow-y: auto;
+    /* background: linear-gradient(145deg, #f7f7f7, #cfcfcf); */
+    background: rgba(255, 255, 255, 0.2);
+
+    
+    border-radius: 0;
+    box-shadow: none;
+    width: 100%;
+}
+
+header {
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #2e3192;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.search-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 20px auto;
+    width: 400px; /* match the width of info boxes */
+}
+
+#locationInput {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-shadow: inset 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+#searchBtn {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    background-color: #3c3cf1;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#searchBtn:hover {
+    background-color: #2a2ad1;
+}
+
+
+.weather-info {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 20px;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.weather-info.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.weather-info h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #2e3192;
+    text-align: center;
+}
+
+.weather-info p {
+    font-size: 18px;
+    margin: 5px 0;
+    color: #222;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.weather-table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background-color: #ffffffcc;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+}
+
+.weather-table caption {
+    caption-side: top;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #2e3192;
+    padding: 10px;
+    background: #e0e0ff;
+    border-bottom: 1px solid #ccc;
+}
+
+.weather-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+    font-size: 16px;
+    color: #333;
+}
+
+.weather-table tr:last-child td {
+    border-bottom: none;
+}
+
+footer {
+    margin-top: 30px;
+    font-size: 14px;
+    color: #555;
+    text-shadow: black 1px 1px 2px;
+    text-align: center;
+}
+
+
+.gif-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('weather.gif');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    z-index: -100;
+    opacity: 1.0;
+    pointer-events: none;
+}
+
+.weather-sections {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px; /* Optional: Adds a gap between the tables */
+    width: 100%; /* Ensures the container spans the available width */
+}
+
+.weather-table {
+    width: 48%;
+    /* Maintain any existing styles for weather-table */
+}
+
+#airQuality {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #333;
+}
+
+body.dark {
+  background-color: black;
+  color: white;
+}
+
+body.light {
+  background-color: white;
+  color: black;
+}
+
+
+
+
